@@ -1,0 +1,14 @@
+{
+  "languageLoc": "English",
+  "logInLoc": "تسجيل الدخول",
+  "forgotPasswordLoc": "هل نسيت كلمة المرور؟",
+  "logInWithFacebookLoc": "تسجيل الدخول باستخدام الفيسبوك",
+  "orLoc": "       او       ",
+  "dontHaveAnAccountLoc": "ليس لديك حساب؟ ",
+  "signUpLoc": "تسجيل حساب جديد",
+  "usernameLoc" : "اسم المستخدم",
+  "passwordLoc" : "كلمة المرور",
+  "mobileNumberOrEmailLoc" : "رقم الهاتف أو البريد الإلكتروني",
+  "fullNameLoc" : "الاسم الكامل",
+  "haveAnAccountLoc" : "هل لديك حساب؟ "
+}

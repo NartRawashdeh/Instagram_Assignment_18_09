@@ -1,0 +1,14 @@
+{
+  "languageLoc": "العربية",
+  "logInLoc": "log in",
+  "forgotPasswordLoc": "forgot password?",
+  "logInWithFacebookLoc": "Log in with Facebook",
+  "orLoc": "       OR       ",
+  "dontHaveAnAccountLoc": "Don't have an account? ",
+  "signUpLoc": "Sign up",
+  "usernameLoc" : "Username",
+  "passwordLoc" : "Password",
+  "mobileNumberOrEmailLoc" : "Mobile Number or Email",
+  "fullNameLoc" : "Full Name",
+  "haveAnAccountLoc" : "Have an account? "
+}
